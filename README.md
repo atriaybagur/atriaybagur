@@ -1,4 +1,4 @@
-### Alex Triay Bagur
+### Hi, I'm Alex 👋
 
 AI Engineer at the London AI Centre, working on federated learning for medical imaging.
 
